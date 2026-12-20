@@ -25,6 +25,7 @@ body {
 /* Dark Mode */
 body:has(#dark-mode:checked),
 body:has(#dark-mode:checked) .nav .container,
+body:has(#dark-mode:checked) .mobile-menu-content,
 body:has(#dark-mode:checked) .disc-text,
 body:has(#dark-mode:checked) .community,
 body:has(#dark-mode:checked) .community div,
@@ -52,6 +53,7 @@ body:has(#dark-mode:checked) .left-community-part button {
 }
 
 body:has(#dark-mode:checked) .disc-text,
+body:has(#dark-mode:checked) .mobile-menu-content .subscribe-btn,
 body:has(#dark-mode:checked) .card-article-1,
 body:has(#dark-mode:checked) .card-article-1,
 body:has(#dark-mode:checked) .card-article-2,

@@ -294,11 +294,9 @@ h2 {
 }
 
 .button-left {
-  /* box-shadow: 5px 5px black; */
   transition: all 0.3s ease;
 }
 .button-right {
-  /* box-shadow: 5px 5px black; */
   transition: all 0.3s ease;
 }
 .button-left button {

@@ -63,11 +63,11 @@ body:has(#dark-mode:checked) .authour-card,
 body:has(#dark-mode:checked) .right-community-part,
 body:has(#dark-mode:checked) .left-community-part button {
   border: 3px solid white;
-  box-shadow: 5px 5px white;
+  box-shadow: 3px 3px white;
 }
 
 body:has(#dark-mode:checked) .fresh-content {
-  box-shadow: 5px 5px white;
+  box-shadow: 3px 3px white;
 }
 body:has(#dark-mode:checked) .nav .container,
 body:has(#dark-mode:checked) .categorie-1,
@@ -98,7 +98,7 @@ body:has(#dark-mode:checked) .categorie-2:hover,
 body:has(#dark-mode:checked) .categorie-3:hover,
 body:has(#dark-mode:checked) .categorie-4:hover,
 body:has(#dark-mode:checked) .categorie-5:hover {
-  box-shadow: 5px 5px white;
+  box-shadow: 3px 3px white;
 }
 body:has(#dark-mode:checked) .f-1 div {
   background-color: #fb2c36;

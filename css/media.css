@@ -1,0 +1,218 @@
+/* sm */
+@media screen and (min-width: 640px) {
+  .w-sm-100 {
+    width: 100%;
+  }
+  .w-sm-75 {
+    width: 75%;
+  }
+  .w-sm-50 {
+    width: 50%;
+  }
+  .w-sm-33 {
+    width: 33.3333%;
+  }
+  .w-sm-25 {
+    width: 25%;
+  }
+  .d-sm-none {
+    display: none;
+  }
+  .d-sm-block {
+    display: block;
+  }
+  .flex-sm-row {
+    flex-direction: row;
+  }
+  .flex-sm-column {
+    flex-direction: column;
+  }
+  .w-screen-sw-90{
+    width: 90%;
+  }
+}
+/* md */
+@media screen and (min-width: 768px) {
+  .w-md-100 {
+    width: 100%;
+  }
+  .w-md-75 {
+    width: 75%;
+  }
+  .w-md-50 {
+    width: 50%;
+  }
+  .w-md-33 {
+    width: 33.3333%;
+  }
+  .w-md-25 {
+    width: 25%;
+  }
+  /* .h-md-40vw {
+    height: 800px;
+  } */
+  .d-md-none {
+    display: none;
+  }
+  .flex-md-row {
+    flex-direction: row;
+  }
+  .flex-md-column {
+    flex-direction: column;
+  }
+  .w-screen-md-90{
+    width: 90%;
+  }
+}
+/* lg */
+@media screen and (min-width: 1024px) {
+  .w-lg-100 {
+    width: 100%;
+  }
+  .w-lg-75 {
+    width: 75%;
+  }
+  .w-lg-50 {
+    width: 50%;
+  }
+  .w-lg-33 {
+    width: 33.3333%;
+  }
+  .w-lg-25 {
+    width: 25%;
+  }
+  .h-lg-100 {
+    height: 100%;
+  }
+  .h-lg-75 {
+    height: 75%;
+  }
+  .h-lg-50 {
+    height: 50%;
+  }
+  .h-lg-33 {
+    height: 33.3333%;
+  }
+  .h-lg-25 {
+    height: 25%;
+  }
+  .h-lg-22vw {
+    height: 20vw;
+  }
+  .h-lg-40vw {
+    height: 40vw;
+  }
+  .d-lg-none {
+    display: none;
+  }
+  .d-lg-block {
+    display: block;
+  }
+  .flex-lg-row {
+    flex-direction: row;
+  }
+  .flex-lg-column {
+    flex-direction: column;
+  }
+  .flex-lg-wrap {
+    flex-wrap: wrap;
+  }
+  .flex-lg-nowrap {
+    flex-wrap: nowrap;
+  }
+  .rotate-lg {
+    transform: rotate(10deg);
+  }
+  .w-screen-lg-85{
+    width: 85%;
+  }
+  .h-lg-45 {
+    height: 45%;
+  }
+   .w-lg-2card {
+    
+    flex: 0 1 420px;
+    
+  }
+}
+/* xl */
+@media screen and (min-width: 1280px) {
+  .w-xl-100 {
+    width: 100%;
+  }
+  .w-xl-75 {
+    width: 75%;
+  }
+  .w-xl-50 {
+    width: 50%;
+  }
+  .w-xl-33 {
+    width: 33.3333%;
+  }
+  .w-xl-25 {
+    width: 25%;
+  }
+  .h-xl-40vw {
+    height: 40vw;
+  }
+  .d-xl-none {
+    display: none;
+  }
+  .d-xl-block {
+    display: block;
+  }
+  .d-xl-flex {
+    display: flex;
+  }
+  .flex-xl-row {
+    flex-direction: row;
+  }
+  .flex-xl-column {
+    flex-direction: column;
+  }
+  .w-xl-2card {
+    
+    flex: 0 1 500px;
+    
+  }
+  .h-xl-50 {
+    height: 550px;
+  }
+  .w-screen-lg-80{
+    width: 80%;
+  }
+}
+/* xxl */
+@media screen and (min-width: 1536px) {
+  .w-xxl-100 {
+    width: 100%;
+  }
+  .w-xxl-75 {
+    width: 75%;
+  }
+  .w-xxl-50 {
+    width: 50%;
+  }
+  .w-xxl-33 {
+    width: 33.3333%;
+  }
+  .w-xxl-25 {
+    width: 25%;
+  }
+  .d-xxl-none {
+    display: none;
+  }
+  .flex-xxl-row {
+    flex-direction: row;
+  }
+  .flex-xxl-column {
+    flex-direction: column;
+  }
+  .w-xxl-3card {
+    flex: 1 1 280px;
+  }
+   .w-screen-lg-70{
+    width: 70%;
+  }
+}
+

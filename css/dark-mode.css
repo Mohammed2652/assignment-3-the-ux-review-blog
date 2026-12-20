@@ -1,0 +1,115 @@
+/* *Dark+Light Mode Style */
+
+.theme-btn .light-icon {
+  display: none;
+  font-size: 20px;
+}
+
+.theme-btn .dark-icon {
+  color: black;
+  font-size: 20px;
+}
+
+#dark-mode:checked ~ * .dark-icon {
+  display: none;
+}
+
+#dark-mode:checked ~ * .light-icon {
+  display: inline-block;
+  color: white;
+}
+
+body {
+  transition: all 0.3s ease;
+}
+/* Dark Mode */
+body:has(#dark-mode:checked),
+body:has(#dark-mode:checked) .nav .container,
+body:has(#dark-mode:checked) .disc-text,
+body:has(#dark-mode:checked) .community,
+body:has(#dark-mode:checked) .community div,
+body:has(#dark-mode:checked) .community p {
+  background-color: #121212;
+}
+body:has(#dark-mode:checked) .fresh-content,
+body:has(#dark-mode:checked) .all-cards-articles button,
+body:has(#dark-mode:checked) .left-community-part button {
+  background-color: white;
+}
+
+body:has(#dark-mode:checked) .nav .container,
+body:has(#dark-mode:checked) .disc-text,
+body:has(#dark-mode:checked) .nav a,
+body:has(#dark-mode:checked) .latest-articles,
+body:has(#dark-mode:checked) .community {
+  color: white;
+}
+body:has(#dark-mode:checked) .all-cards-articles button,
+body:has(#dark-mode:checked) .fresh-content,
+body:has(#dark-mode:checked) .all-categories,
+body:has(#dark-mode:checked) .left-community-part button {
+  color: black;
+}
+
+body:has(#dark-mode:checked) .disc-text,
+body:has(#dark-mode:checked) .card-article-1,
+body:has(#dark-mode:checked) .card-article-1,
+body:has(#dark-mode:checked) .card-article-2,
+body:has(#dark-mode:checked) .card-article-3,
+body:has(#dark-mode:checked) .frist-right-part,
+body:has(#dark-mode:checked) .second-right-part,
+body:has(#dark-mode:checked) .all-cards-articles button,
+body:has(#dark-mode:checked) .authour-card,
+body:has(#dark-mode:checked) .right-community-part,
+body:has(#dark-mode:checked) .left-community-part button {
+  border: 3px solid white;
+  box-shadow: 5px 5px white;
+}
+
+body:has(#dark-mode:checked) .fresh-content {
+  box-shadow: 5px 5px white;
+}
+body:has(#dark-mode:checked) .nav .container,
+body:has(#dark-mode:checked) .categorie-1,
+body:has(#dark-mode:checked) .categorie-1,
+body:has(#dark-mode:checked) .categorie-2,
+body:has(#dark-mode:checked) .categorie-3,
+body:has(#dark-mode:checked) .categorie-4,
+body:has(#dark-mode:checked) .categorie-5,
+body:has(#dark-mode:checked) .community-card,
+body:has(#dark-mode:checked) .f-1 div,
+body:has(#dark-mode:checked) .f-2 div,
+body:has(#dark-mode:checked) .f-3 div,
+body:has(#dark-mode:checked) .f-4 div,
+body:has(#dark-mode:checked) .left-community-part P,
+body:has(#dark-mode:checked) .title-card-1,
+body:has(#dark-mode:checked) .title-card-2,
+body:has(#dark-mode:checked) .title-card-3,
+body:has(#dark-mode:checked) .card-1 span,
+body:has(#dark-mode:checked) .card-2 span,
+body:has(#dark-mode:checked) .card-3 span,
+body:has(#dark-mode:checked) .founder, 
+body:has(#dark-mode:checked) .lead,
+body:has(#dark-mode:checked) .viral {
+  border: 3px solid white;
+}
+body:has(#dark-mode:checked) .categorie-1:hover,
+body:has(#dark-mode:checked) .categorie-2:hover,
+body:has(#dark-mode:checked) .categorie-3:hover,
+body:has(#dark-mode:checked) .categorie-4:hover,
+body:has(#dark-mode:checked) .categorie-5:hover {
+  box-shadow: 5px 5px white;
+}
+body:has(#dark-mode:checked) .f-1 div {
+  background-color: #fb2c36;
+}
+body:has(#dark-mode:checked) .f-2 div {
+  background-color: #2b7fff;
+}
+body:has(#dark-mode:checked) .f-3 div {
+  background-color: #ad46ff;
+}
+body:has(#dark-mode:checked) .f-4 div {
+  background-color: #00c950;
+}
+/* *--------------------- */

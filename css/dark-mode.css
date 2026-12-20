@@ -88,7 +88,7 @@ body:has(#dark-mode:checked) .title-card-3,
 body:has(#dark-mode:checked) .card-1 span,
 body:has(#dark-mode:checked) .card-2 span,
 body:has(#dark-mode:checked) .card-3 span,
-body:has(#dark-mode:checked) .founder, 
+body:has(#dark-mode:checked) .founder,
 body:has(#dark-mode:checked) .lead,
 body:has(#dark-mode:checked) .viral {
   border: 3px solid white;

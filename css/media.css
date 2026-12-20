@@ -27,8 +27,11 @@
   .flex-sm-column {
     flex-direction: column;
   }
-  .w-screen-sw-90{
+  .w-screen-sw-90 {
     width: 90%;
+  }
+  .w-sm-2card {
+    flex: 0 1 calc(50% - 10px);
   }
 }
 /* md */
@@ -60,7 +63,7 @@
   .flex-md-column {
     flex-direction: column;
   }
-  .w-screen-md-90{
+  .w-screen-md-90 {
     width: 90%;
   }
 }
@@ -123,16 +126,14 @@
   .rotate-lg {
     transform: rotate(10deg);
   }
-  .w-screen-lg-85{
+  .w-screen-lg-85 {
     width: 85%;
   }
   .h-lg-45 {
     height: 45%;
   }
-   .w-lg-2card {
-    
-    flex: 0 1 420px;
-    
+  .w-lg-2card {
+    flex: 0 1 calc(50% - 10px);
   }
 }
 /* xl */
@@ -171,14 +172,15 @@
     flex-direction: column;
   }
   .w-xl-2card {
-    
-    flex: 0 1 500px;
-    
+    flex: 0 1 calc(50% - 10px);
+  }
+  .w-xl-4card {
+    flex: 0 1 calc(25% - 10px);
   }
   .h-xl-50 {
     height: 550px;
   }
-  .w-screen-lg-80{
+  .w-screen-lg-80 {
     width: 80%;
   }
 }
@@ -211,8 +213,7 @@
   .w-xxl-3card {
     flex: 1 1 280px;
   }
-   .w-screen-lg-70{
+  .w-screen-lg-70 {
     width: 70%;
   }
 }
-

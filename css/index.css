@@ -2,6 +2,9 @@
 .w-20 {
   width: 20%;
 }
+.w-1card {
+  flex: 0 1 calc(100%);
+}
 .pos-relative {
   position: relative;
 }
@@ -491,7 +494,7 @@ h2 {
   transform: rotate(30deg);
 }
 .left-card-article img {
-  width: 280px;
+  width: 240px;
 }
 .title-card-1,
 .title-card-2,
@@ -525,7 +528,6 @@ h2 {
 .about-card span {
   display: flex;
   align-items: center;
-  /* flex: 1 1 50%; */
 }
 .about-card i {
   font-size: 14px;

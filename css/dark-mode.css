@@ -64,12 +64,12 @@ body:has(#dark-mode:checked) .all-cards-articles button,
 body:has(#dark-mode:checked) .authour-card,
 body:has(#dark-mode:checked) .right-community-part,
 body:has(#dark-mode:checked) .left-community-part button {
-  border: 3px solid white;
-  box-shadow: 3px 3px white;
+  border: 3px solid hsl(0, 0%, 25%);
+  box-shadow: 3px 3px hsl(0, 0%, 25%);
 }
 
 body:has(#dark-mode:checked) .fresh-content {
-  box-shadow: 3px 3px white;
+  box-shadow: 3px 3px hsl(0, 0%, 25%);
 }
 body:has(#dark-mode:checked) .nav .container,
 body:has(#dark-mode:checked) .categorie-1,
@@ -93,14 +93,14 @@ body:has(#dark-mode:checked) .card-3 span,
 body:has(#dark-mode:checked) .founder,
 body:has(#dark-mode:checked) .lead,
 body:has(#dark-mode:checked) .viral {
-  border: 3px solid white;
+  border: 3px solid hsl(0, 0%, 25%);
 }
 body:has(#dark-mode:checked) .categorie-1:hover,
 body:has(#dark-mode:checked) .categorie-2:hover,
 body:has(#dark-mode:checked) .categorie-3:hover,
 body:has(#dark-mode:checked) .categorie-4:hover,
 body:has(#dark-mode:checked) .categorie-5:hover {
-  box-shadow: 3px 3px white;
+  box-shadow: 3px 3px hsl(0, 0%, 25%);
 }
 body:has(#dark-mode:checked) .f-1 div {
   background-color: #fb2c36;

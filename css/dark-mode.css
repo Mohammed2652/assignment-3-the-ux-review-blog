@@ -5,22 +5,18 @@
   font-size: 20px;
   cursor: pointer;
 }
-
 .theme-btn .dark-icon {
   color: black;
   font-size: 20px;
   cursor: pointer;
 }
-
 #dark-mode:checked ~ * .dark-icon {
   display: none;
 }
-
 #dark-mode:checked ~ * .light-icon {
   display: inline-block;
   color: white;
 }
-
 body {
   transition: all 0.3s ease;
 }
@@ -53,7 +49,6 @@ body:has(#dark-mode:checked) .all-categories,
 body:has(#dark-mode:checked) .left-community-part button {
   color: black;
 }
-
 body:has(#dark-mode:checked) .disc-text,
 body:has(#dark-mode:checked) .mobile-menu-content .subscribe-btn,
 body:has(#dark-mode:checked) .card-article-1,
@@ -69,7 +64,6 @@ body:has(#dark-mode:checked) .left-community-part button {
   border: 3px solid hsl(0, 0%, 25%);
   box-shadow: 3px 3px hsl(0, 0%, 25%);
 }
-
 body:has(#dark-mode:checked) .fresh-content {
   box-shadow: 3px 3px hsl(0, 0%, 25%);
 }

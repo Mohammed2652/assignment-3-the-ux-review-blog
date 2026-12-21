@@ -177,7 +177,7 @@ i {
 
 .burger-btn i {
   color: #000;
-  font-size: 12px;
+  font-size: 20px;
 }
 /* *Mobile menu */
 
@@ -215,6 +215,9 @@ i {
   height: 35px;
   border: 2px solid black;
   cursor: pointer;
+}
+.fa-xmark{
+  font-size: 20px;
 }
 .mobile-menu-content div {
   row-gap: 25px;

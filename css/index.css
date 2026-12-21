@@ -65,6 +65,9 @@
 .d-block {
   display: block;
 }
+.overflow-hidden{
+  overflow: hidden;
+}
 html {
   scroll-behavior: smooth;
 }

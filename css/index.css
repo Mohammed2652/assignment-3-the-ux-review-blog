@@ -95,7 +95,6 @@ a {
 /* ? Start Nav-Bar Style Section  */
 .nav {
   top: 10px;
-  /* bottom: 0; */
   left: 0;
   right: 0;
   z-index: 100;
@@ -239,9 +238,6 @@ i {
   font-weight: bold;
   margin-top: 35px;
 }
-/* #menu-toggle:checked ~ .mobile-menu-container {
-  display: block;
-} */
 .nav:has(#menu-toggle:checked) .mobile-menu-container {
   display: block;
 }
@@ -253,14 +249,12 @@ i {
   background-color: #fff085;
   padding-top: 120px;
   padding-bottom: 80px;
-  /* z-index: 5; */
 }
 .hero .container {
   gap: 50px;
 }
 .left-hero-part {
   row-gap: 10px;
-  /* width: 50%; */
 }
 
 .trending-box {
@@ -288,7 +282,7 @@ h2 {
 .blue-text {
   text-shadow: 2px 2px black;
 }
-/* .all */
+
 .disc-text {
   background-color: #ffffff;
   border: 2px black solid;

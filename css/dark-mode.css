@@ -3,11 +3,13 @@
 .theme-btn .light-icon {
   display: none;
   font-size: 20px;
+  cursor: pointer;
 }
 
 .theme-btn .dark-icon {
   color: black;
   font-size: 20px;
+  cursor: pointer;
 }
 
 #dark-mode:checked ~ * .dark-icon {

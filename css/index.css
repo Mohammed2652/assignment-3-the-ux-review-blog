@@ -156,6 +156,7 @@ i {
   font-weight: 800;
   font-size: 12px;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .right-nav-part:hover {
@@ -216,7 +217,7 @@ i {
   border: 2px solid black;
   cursor: pointer;
 }
-.fa-xmark{
+.fa-xmark {
   font-size: 20px;
 }
 .mobile-menu-content div {
@@ -299,18 +300,14 @@ h2 {
   column-gap: 20px;
 }
 
-.button-left {
-  transition: all 0.3s ease;
-}
-.button-right {
-  transition: all 0.3s ease;
-}
 .button-left button {
   background-color: black;
   color: #ffffff;
   border: 3px solid black;
   box-shadow: 5px 5px black;
   padding: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .button-right button {
@@ -319,6 +316,8 @@ h2 {
   border: 3px solid black;
   box-shadow: 5px 5px black;
   padding: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
 }
 .button-left button:hover,
 .button-right button:hover {
@@ -550,6 +549,7 @@ h2 {
   font-weight: 700;
   column-gap: 5px;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 .all-cards-articles button:hover {
   transform: translate(3px, 3px);
@@ -590,7 +590,8 @@ h2 {
 .frist-01 div h5,
 .frist-02 div h5,
 .frist-03 div h5 {
-  transition: transform 0.3s ease;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 .frist-01 div h5:hover {
   color: #fb2c36;
@@ -635,11 +636,11 @@ h2 {
 }
 .all-categories span {
   border: 2px solid black;
-  /* box-shadow: 5px 5px black; */
   padding: 15px;
   font-size: 16px;
   font-weight: 700;
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 .categorie-1 {
   background-color: #fef9c2;
@@ -797,11 +798,28 @@ h2 {
   gap: 30px;
 }
 .author-channels div {
-  /* width: fit-content; */
-  /* height: 500px; */
   background-color: black;
+  border: 1px solid black;
   padding: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
+.author-channels .twitter-icon:hover {
+  background-color: #1da1f2;
+  transform: translate(-3px, -3px);
+  box-shadow: 4px 4px black;
+}
+.author-channels .linkedin-icon:hover {
+  background-color: #155dfc;
+  transform: translate(-3px, -3px);
+  box-shadow: 4px 4px black;
+}
+.author-channels .instagram-icon:hover {
+  background-color: #e60076;
+  transform: translate(-3px, -3px);
+  box-shadow: 4px 4px black;
+}
+
 .author-channels i {
   color: #ffffff;
   font-size: 16px;

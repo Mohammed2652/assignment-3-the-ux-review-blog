@@ -30,6 +30,13 @@ body:has(#dark-mode:checked) .community div,
 body:has(#dark-mode:checked) .community p {
   background-color: #121212;
 }
+body:has(#dark-mode:checked) .hero,
+body:has(#dark-mode:checked) .authors {
+  background-color: #fff18561;
+}
+body:has(#dark-mode:checked) .cube-2::before {
+  background-color: #bcb0591e;
+}
 body:has(#dark-mode:checked) .fresh-content,
 body:has(#dark-mode:checked) .all-cards-articles button,
 body:has(#dark-mode:checked) .left-community-part button {

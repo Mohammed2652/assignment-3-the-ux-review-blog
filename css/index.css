@@ -87,8 +87,8 @@ a {
 * {
   box-sizing: border-box;
 }
-::selection{
-  background-color: #FFD15B;
+::selection {
+  background-color: #ffd15b;
   color: #000;
 }
 
@@ -166,7 +166,7 @@ i {
   margin-right: 15px;
   border: 1px solid black;
   background-color: white;
-  box-shadow: 2px 2px black;
+  box-shadow: 3px 3px black;
   text-align: center;
   width: 30px;
   height: 30px;
@@ -209,7 +209,8 @@ i {
 .close-btn {
   width: 35px;
   height: 35px;
-  border: 2px solid black;
+  border: 1px solid black;
+  box-shadow: 3px 3px black;
   cursor: pointer;
 }
 .fa-xmark {
@@ -571,7 +572,7 @@ h2 {
 .frist-02 div h5,
 .frist-03 div h5 {
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: color 0.3s ease;
 }
 .frist-01 div h5:hover {
   color: #fb2c36;
@@ -707,6 +708,12 @@ h2 {
 .author-card-3:hover {
   transform: translate(-3px, -3px);
 }
+.authour-card h4 {
+  font-size: 30px;
+  font-weight: 900;
+  margin: 5px 0px;
+  transition: all 0.3s ease;
+}
 .author-card-1:hover h4 {
   color: #e7000b;
 }
@@ -715,11 +722,6 @@ h2 {
 }
 .author-card-3:hover h4 {
   color: #ad46ff;
-}
-.authour-card h4 {
-  font-size: 30px;
-  font-weight: 900;
-  margin: 5px 0px;
 }
 .authour-card p {
   font-size: 16px;

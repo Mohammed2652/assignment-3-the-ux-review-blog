@@ -22,6 +22,7 @@ body {
 }
 /* Dark Mode */
 body:has(#dark-mode:checked),
+body:has(#dark-mode:checked) .burger-btn,
 body:has(#dark-mode:checked) .nav .container,
 body:has(#dark-mode:checked) .mobile-menu-content,
 body:has(#dark-mode:checked) .disc-text,
@@ -31,7 +32,10 @@ body:has(#dark-mode:checked) .community p {
   background-color: #121212;
 }
 body:has(#dark-mode:checked) .hero,
-body:has(#dark-mode:checked) .authors {
+body:has(#dark-mode:checked) .authors,
+body:has(#dark-mode:checked) .subscribe-btn,
+body:has(#dark-mode:checked) .right-nav-part,
+body:has(#dark-mode:checked) .subscribe-button button {
   background-color: #fff18561;
 }
 body:has(#dark-mode:checked) .cube-2::before {
@@ -42,9 +46,10 @@ body:has(#dark-mode:checked) .all-cards-articles button,
 body:has(#dark-mode:checked) .left-community-part button {
   background-color: white;
 }
-
+body:has(#dark-mode:checked) .burger-btn i,
 body:has(#dark-mode:checked) .nav .container,
 body:has(#dark-mode:checked) .disc-text,
+body:has(#dark-mode:checked) .subscribe-button button,
 body:has(#dark-mode:checked) .nav a,
 body:has(#dark-mode:checked) .latest-articles,
 body:has(#dark-mode:checked) .community {
@@ -56,6 +61,8 @@ body:has(#dark-mode:checked) .all-categories,
 body:has(#dark-mode:checked) .left-community-part button {
   color: black;
 }
+body:has(#dark-mode:checked) .close-btn,
+body:has(#dark-mode:checked) .burger-btn,
 body:has(#dark-mode:checked) .disc-text,
 body:has(#dark-mode:checked) .mobile-menu-content .subscribe-btn,
 body:has(#dark-mode:checked) .card-article-1,

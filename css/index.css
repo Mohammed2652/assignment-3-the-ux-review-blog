@@ -252,7 +252,7 @@ i {
   padding-bottom: 80px;
 }
 .hero .container {
-  gap: 50px;
+  gap: 40px;
 }
 .left-hero-part {
   row-gap: 10px;
@@ -283,7 +283,7 @@ h2 {
   text-shadow: 2px 2px black;
 }
 .disc-text {
-  width: 95%;
+  width: 90%;
   background-color: #ffffff;
   border: 2px black solid;
   padding: 1px 5px;

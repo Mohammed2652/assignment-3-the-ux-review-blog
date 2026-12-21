@@ -87,6 +87,10 @@ a {
 * {
   box-sizing: border-box;
 }
+::selection{
+  background-color: #FFD15B;
+  color: #000;
+}
 
 /* ! End General Style */
 /* ------------------------------------- */
